@@ -1263,6 +1263,17 @@
                 "channelId": "UCkhViRjLUKgIcVpar9JiNrw",
                 "channelTitle": "珠乃井ナナ / Tamanoi Nana【にじさんじ】"
               }
+            },
+            {
+              "id": "WkbQPgMoikY",
+              "type": "regular",
+              "cached": {
+                "title": "【歌ってみた】Tot Musica / Ado（ウタ from ONE PIECE FILM RED）【にじさんじ/珠乃井ナナ】",
+                "thumbnail": "https://i.ytimg.com/vi/WkbQPgMoikY/hqdefault.jpg",
+                "publishedAt": "2026-12-17T12:51:42Z",
+                "channelId": "UCkhViRjLUKgIcVpar9JiNrw",
+                "channelTitle": "珠乃井ナナ / Tamanoi Nana【にじさんじ】"
+              }
             }
           ],
           "channelId": "UC1zFJrfEKgQlCYy30F3aOldA"
@@ -1687,7 +1698,7 @@
   ],
   "config": {
     "fetchTime": "6:00",
-    "lastFetch": "2026-12-17T01:38:51.205Z",
+    "lastFetch": "2026-12-17T23:58:36.216Z",
     "fetchedArtists": [
       "kanae",
       "kuzuha",
