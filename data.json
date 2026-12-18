@@ -935,6 +935,17 @@
           "name": "歌ってみた",
           "videos": [
             {
+              "id": "WkbQPgMoikY",
+              "type": "regular",
+              "cached": {
+                "title": "【歌ってみた】Tot Musica / Ado（ウタ from ONE PIECE FILM RED）【にじさんじ/珠乃井ナナ】",
+                "thumbnail": "https://i.ytimg.com/vi/WkbQPgMoikY/hqdefault.jpg",
+                "publishedAt": "2026-12-18T11:30:09Z",
+                "channelId": "UCkhViRjLUKgIcVpar9JiNrw",
+                "channelTitle": "珠乃井ナナ / Tamanoi Nana【にじさんじ】"
+              }
+            },
+            {
               "id": "x-__Ed5GTuk",
               "type": "regular",
               "cached": {
@@ -1260,17 +1271,6 @@
                 "title": "【MV】シャオシャオ蘭々♪ / いずれ菖蒲か杜若",
                 "thumbnail": "https://i.ytimg.com/vi/Wuf5CLGgxJY/hqdefault.jpg",
                 "publishedAt": "2024-06-19T09:00:33Z",
-                "channelId": "UCkhViRjLUKgIcVpar9JiNrw",
-                "channelTitle": "珠乃井ナナ / Tamanoi Nana【にじさんじ】"
-              }
-            },
-            {
-              "id": "WkbQPgMoikY",
-              "type": "regular",
-              "cached": {
-                "title": "【歌ってみた】Tot Musica / Ado（ウタ from ONE PIECE FILM RED）【にじさんじ/珠乃井ナナ】",
-                "thumbnail": "https://i.ytimg.com/vi/WkbQPgMoikY/hqdefault.jpg",
-                "publishedAt": "2026-12-17T12:51:42Z",
                 "channelId": "UCkhViRjLUKgIcVpar9JiNrw",
                 "channelTitle": "珠乃井ナナ / Tamanoi Nana【にじさんじ】"
               }
@@ -1698,7 +1698,7 @@
   ],
   "config": {
     "fetchTime": "6:00",
-    "lastFetch": "2026-12-17T23:58:36.216Z",
+    "lastFetch": "2026-12-18T23:57:59.018Z",
     "fetchedArtists": [
       "kanae",
       "kuzuha",
