@@ -343,17 +343,6 @@
                 "channelId": "UCspv01oxUFf_MTSipURRhkA",
                 "channelTitle": "Kanae Channel"
               }
-            },
-            {
-              "id": "Q1LuTBDbaeQ",
-              "type": "regular",
-              "cached": {
-                "title": "Private video",
-                "thumbnail": "https://i.ytimg.com/vi/Q1LuTBDbaeQ/hqdefault.jpg",
-                "publishedAt": "2026-11-20T11:02:25Z",
-                "channelId": "UCspv01oxUFf_MTSipURRhkA",
-                "channelTitle": "Kanae Channel"
-              }
             }
           ],
           "channelId": "UCspv01oxUFf_MTSipURRhkA"
@@ -1698,7 +1687,7 @@
   ],
   "config": {
     "fetchTime": "6:00",
-    "lastFetch": "2026-12-23T00:50:42.102Z",
+    "lastFetch": "2026-12-24T00:58:15.587Z",
     "fetchedArtists": [
       "kanae",
       "kuzuha",
